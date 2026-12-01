@@ -1,0 +1,15 @@
+<resources>
+    <style name="Theme.Wavy" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:colorAccent">#43B8EE</item>
+        <item name="android:navigationBarColor">#07121E</item>
+        <item name="android:statusBarColor">#07121E</item>
+    </style>
+    <style name="Theme.Wavy.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/wavy_splash_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_wavy_mark</item>
+        <item name="postSplashScreenTheme">@style/Theme.Wavy</item>
+    </style>
+</resources>
