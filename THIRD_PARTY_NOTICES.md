@@ -13,7 +13,7 @@ The following direct dependencies are used. Their published artifacts identify A
 | AndroidX Activity Compose 1.13.0, Core SplashScreen 1.2.0, Lifecycle 2.10.0 | Android lifecycle and app integration | [Apache License 2.0](https://github.com/androidx/androidx) |
 | Preferences DataStore 1.2.1 | Local preferences | [Apache License 2.0](https://github.com/androidx/androidx) |
 | Media3 ExoPlayer and Session 1.11.1 | Local playback and media session | [Apache License 2.0](https://github.com/androidx/media) |
-| Room 2.8.5 (runtime, KTX, compiler, testing) | Local database | [Apache License 2.0](https://github.com/androidx/androidx) |
+| Room 2.8.5 (runtime, KTX, compiler) | Local database | [Apache License 2.0](https://github.com/androidx/androidx) |
 | kotlinx-coroutines-test 1.10.2 | Unit-test coroutine scheduler | [Apache License 2.0](https://github.com/Kotlin/kotlinx.coroutines) |
 | JUnit 4.13.2 | Unit tests | [EPL 1.0](https://github.com/junit-team/junit4) |
 
